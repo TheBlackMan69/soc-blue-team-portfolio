@@ -1,0 +1,53 @@
+# Hi, I'm Alexandre J
+
+## About Me
+I am an aspiring cybersecurity professional from Ljubljana, Slovenia, currently building my skills through hands-on labs and practical exercises.
+
+My long-term goal is to develop strong foundations in defensive security and gradually transition into penetration testing and security tooling.
+
+## Current Focus
+- Learning cybersecurity fundamentals through practical labs
+- Understanding how systems are attacked and how to defend them
+- Building basic knowledge of log analysis and system behavior
+- Developing a consistent learning and documentation workflow
+
+## Learning Progress
+I am actively working through platforms like TryHackMe, where I have completed multiple rooms covering:
+
+- Windows exploitation basics (Blue Room)
+- Linux privilege escalation
+- Networking fundamentals (DNS, HTTP)
+- Scanning and enumeration (Nmap)
+- Introduction to Metasploit
+- Defensive security fundamentals
+
+## Projects (In Progress)
+- Blue Room writeup (Windows exploitation & misconfigurations)
+- SOC-style lab writeup (basic alert analysis)
+- Log analysis project (beginner level investigation)
+
+## Tools & Technologies (Beginner Level)
+- Kali Linux
+- Nmap
+- Metasploit
+- Linux CLI
+- Basic networking (DNS, HTTP)
+
+## What I'm Working Towards
+- Understanding how real-world attacks happen
+- Learning how to analyze logs and investigate incidents
+- Gaining experience with SOC workflows
+- Building a strong foundation for future penetration testing
+
+## Long-Term Goal
+To become a cybersecurity professional with a focus on penetration testing, including the ability to build or understand security tools.
+
+## Portfolio
+This profile will gradually include:
+- Structured writeups
+- Lab analyses
+- Notes and learning progress
+- Small security-related projects
+
+## Location
+Ljubljana, Slovenia
